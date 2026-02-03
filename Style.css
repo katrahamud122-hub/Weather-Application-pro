@@ -1,0 +1,76 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f2f4f8;
+
+}
+
+nav{
+    background: #1e293b;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a{
+    color:white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+
+
+} 
+.container{
+    max-width: 600px;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.home h1{
+    text-align: center;
+}
+
+.home .btn{
+    display: inline-block;
+    margin-top:15px;
+}
+
+/* weather page */
+input{
+    width: 80%;
+    padding: 10px;
+    margin:10px 0;
+}
+
+button{
+    background: #2563eb;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+#checkWeatherBtn:hover{
+    background:#1e293b;
+}
+#weatherResult{
+    margin-top: 15px;
+    font-weight: bold;
+
+}
+.about p{
+    line-height: 1.6;
+
+}
+.contact{
+    margin:10px 0;
+}
+footer{
+    background: #1e293b;
+    color:white;
+    text-align: center;
+    padding: 15px;
+    padding-bottom: 25px;
+    
+}
